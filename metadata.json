@@ -1,0 +1,8 @@
+{
+  "name": "MANAS360 AI Healthcare Platform",
+  "description": "A comprehensive digital mental health platform featuring an AI-powered help center, verified therapists, and 24/7 crisis support.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
